@@ -1,6 +1,6 @@
 {
   "title": "Autism Spectrum Disorder Whole Exome Sequencing",
-  "description": "Whole exome sequencing data from 68 individuals with Autism Spcetrum Disorder were recruited at the Montreal Neurological Institute and Hospital. Recruiting clinician was Dr. Guy Rouleau. Sequencing reads were processed using a Burrows-Wheeler Aligner (BWA) alignment, Genome Analysis Toolkit (GATK)/Picard post-alignment, and GATK HaplotypeCaller calling pipeline.",
+  "description": "Whole exome sequencing data from 68 individuals with Autism Spectrum Disorder were recruited at the Montreal Neurological Institute and Hospital. Recruiting clinician was Dr. Guy Rouleau. Sequencing reads were processed using a Burrows-Wheeler Aligner (BWA) alignment, Genome Analysis Toolkit (GATK)/Picard post-alignment, and GATK HaplotypeCaller calling pipeline.",
   "creators": [
     {
       "name": "The Montreal Neurological Institute and Hospital Bioinformatics Core",
